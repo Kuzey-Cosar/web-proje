@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şehrim Merzifon - Kuzey Coşar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .city-hero-carousel .carousel-item img {
+            height: 450px; 
+            object-fit: cover;
+            filter: brightness(0.8);
+            width: 100%; 
+        }
+        .city-hero-carousel .carousel-caption {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: .5rem;
+            padding: 1rem;
+        }
+        .city-section {
+            padding-top: 3rem;
+            padding-bottom: 2rem;
+        }
+        .city-section img {
+            border-radius: .5rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .sticky-navbar-offset { 
+            scroll-margin-top: 70px; 
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Anasayfa.html">Ana Sayfa</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Hakkımda.html">Hakkımda</a> </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="Özgeçmiş.html">Özgeçmiş</a> </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            İlgi Alanlarım
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Müzik.html">Müzik</a></li>
+                            <li><a class="dropdown-item" href="Spor.html">Spor</a></li>
+                            <li><a class="dropdown-item" href="Film.html">Film</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Şehrim
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Merzifon.html">Merzifon</a></li>
+                            <li><a class="dropdown-item" href="Mirasımız.html">Mirasımız</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="login.html" class="btn btn-outline-danger" target="_blank">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="merzifonSlider" class="carousel slide city-hero-carousel mt-3 mb-3" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#merzifonSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#merzifonSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#merzifonSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#merzifonSlider" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <a href="#tashan"> <img src="taşhan 2.jpg" class="d-block w-100" alt="Merzifon Taşhan">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Taşhan</h5>
+                        <p>Merzifon'un tarihi ticaret merkezi Taşhan hakkında bilgi almak için tıklayın.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="#saat-kulesi">
+                    <img src="saatkulesi.jpg" class="d-block w-100" alt="Merzifon Saat Kulesi">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Saat Kulesi</h5>
+                        <p>Şehrin sembollerinden tarihi Saat Kulesi'ni keşfedin.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="#kara-mustafa-pasa-camii">
+                    <img src="karampcami.jpg" class="d-block w-100" alt="Kara Mustafa Paşa Camii">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Kara Mustafa Paşa Camii</h5>
+                        <p>Merzifonlu Kara Mustafa Paşa tarafından yaptırılan tarihi cami ve külliyesi.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="#bedesten">
+                    <img src="paşahamamı.jpg" class="d-block w-100" alt="Merzifon Paşa Hamamı">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Tarihi Paşa Hamamı</h5>
+                        <p>Tarihi dokusuyla Bedesten ve Çifte Hamam hakkında daha fazla bilgi.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#merzifonSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#merzifonSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </header>
+
+    <main class="container mt-4 mb-5">
+
+        <section id="merzifon-genel" class="city-section text-center mb-5">
+            <h1 class="display-5 fw-bold">Amasya'nın İncisi: Merzifon</h1>
+            <p class="lead col-lg-8 mx-auto">Anadolu'nun kadim topraklarında yer alan, tarihi ve kültürel zenginlikleriyle öne çıkan Merzifon'a hoş geldiniz. Yeşilırmak Havzası'nın bereketli toprakları üzerinde kurulu olan şehrimiz, misafirperver insanları ve sakin atmosferiyle bilinir.</p>
+            <p><strong>Nüfus (Yaklaşık):</strong> Merzifon nüfusu 2024 yılına göre 76.854. Bu nüfus, 38.031 erkek ve 38.823 kadından oluşmaktadır.</p>
+        </section>
+
+        <hr class="my-5">
+
+        <h2 class="text-center mb-4 city-section-title fw-bold">Merzifon'da Keşfedilecek Yerler</h2>
+
+        <section id="tashan" class="city-section mb-5 sticky-navbar-offset">
+            <div class="row align-items-center">
+                <div class="col-md-5 order-md-1">
+                    <img src="taşhan.jpg" class="img-fluid" alt="Taşhan Detay">
+                </div>
+                <div class="col-md-7 order-md-2">
+                    <h3 class="mt-3 mt-md-0"><i class="bi bi-building me-2"></i>Taşhan</h3>
+                    <p>Taşhan Merzifon’da Kara Mustafa Paşa Camii ile Bedesten’in hemen yanında yer alır. Yapım kitabesi bulunmadığı için yapım tarihi tam olarak bilinmese de mimari özellikleri 17'nci yüzyılda yapıldığını göstermektedir. Duvarlarında kesme taş ve tuğlanın kullanıldığı han dikdörtgen planlı olup iç mekana güney cephesindeki yuvarlak kemerli büyük bir kapıdan girilir. İki katlı hanın alt katında dış cephede dükkanlar bulunur. Bunlar, sivri kemerli küçük bölümler halinde birbirlerinden ayrılırlar. Hanın iç kısmı üzeri açık avlu biçimindedir. Avlunun kuzey kısmında taş sütunlar üzerindeki sivri kemerlerin oluşturduğu revaklar, bunların arkasında da büyük taş konsollar üzerine oturan cumba biçiminde odalarla odaların altında hayvanlar için yapılmış ahırlar bulunur. Hanın doğu ve batı cephelerinde de avluya açılan odalar yer alır. İkinci kat da revaklıdır. Doğu ve batı cephelerdeki taş sütunların taşıdığı tuğla kemerli revakların üzeri çapraz tonozlarla örtülüdür. Bunların arkasında birer pencere ve kapısıyla kubbeli odalar yer alır. Kuzey ve güney cephedeki revakların kemerlerinin içleri taş duvarlarla örülmüş, buralara kuşevleri yerleştirilmiştir. Kuzey cephede revakların hemen önüne yapılmış iki çeşme iç mekana ayrı bir güzellik katmaktadır. Günümüzde restorasyonu yapılan taşhan otel olarak faaliyet göstermektedir.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="saat-kulesi" class="city-section mb-5 sticky-navbar-offset">
+    <div class="row align-items-center">
+        <div class="col-md-5 order-md-2">
+            <img src="saatkulesi 2.jpg" class="img-fluid" alt="Saat Kulesi Detay">
+        </div>
+        <div class="col-md-7 order-md-1">
+            <h3 class="mt-3 mt-md-0"><i class="bi bi-clock-history me-2"></i>Saat Kulesi</h3>
+            <p>Merzifon Saat Kulesi, 1414 yılında, Yıldırım Beyazıt’ ın oğlu Çelebi Mehmet tarafından yaptırılan medresenin giriş kapısının hemen üzerinde yer alıyor. Merzifon’ un önemli tarihi eserlerinden biridir. Merzifon Saat Kulesi, aslında bir minareden oluşuyor.</p>
+            <br>
+            <p>Merzifon'un birçok yerinden görülebilen saat kulesi, Amasya Mutasarrıfı Ziya Paşa tarafından yenilenmiştir. 1866'da inşa edilmiştir. Çemberlerle çevrili yuvarlak kule, yapılı saatin gövdesinde bir de şerefe bulmaktadır. Ağırlık sistemiyle çalışan kule saatlerinden kabul edilen Merzifon Saat Kulesi, günümüzde de zamanı göstermektedir.</p>
+            <br>
+            <p>Merzifon Saat Kulesi tuğladan yapılmış silindirik gövdelidir. Bu gövde üç çember ile daha hareketli bir görünüm kazandırılmıştır. Minareyi andıran kulenin köşeleri prizma şeklinde olup, her yüzüne yuvarlak kadranlı birer saat yerleştirilmiştir.</p>
+            <br>
+            <p>Üzeri kubbe ile örtülü olan saat kulesinin çanının sesinin iyi duyulabilmesi için her yöne yuvarlak kemerli birer pencere açılmıştır.</p>
+        </div>
+    </div>
+</section>
+
+       <section id="kara-mustafa-pasa-camii" class="city-section mb-5 sticky-navbar-offset">
+    <div class="row align-items-center">
+        <div class="col-md-5 order-md-1">
+            <img src="karampcamii şadırvan 2.jpg" 
+                 class="img-fluid rounded shadow-sm mb-3" 
+                 alt="Kara Mustafa Paşa Camii Şadırvan Görünümü 1" 
+                 style="width: 100%; height: 280px; object-fit: cover;">
+
+            <img src="karampcamii şadırvan.jpg" 
+                 class="img-fluid rounded shadow-sm" 
+                 alt="Kara Mustafa Paşa Camii Şadırvan Görünümü 2" 
+                 style="width: 100%; height: 280px; object-fit: cover;">
+        </div>
+        <div class="col-md-7 order-md-2">
+            <h3 class="mt-3 mt-md-0"><i class="bi bi-moon-stars-fill me-2"></i>Kara Mustafa Paşa Camii ve Külliyesi</h3>
+            <p>Osmanlı sadrazamlarından Kara Mustafa Paşa tarafından 1666 yılında yaptırılmıştır. Dikdörtgen planlı caminin dış duvarları tümüyle düzgün kesme taştan örülmüştür. Sivri kemerlerle bağlı dört sütunun oluşturduğu üç gözlü, tavanı ahşap kaplı bir son cemaatyeri bulunur. İbadet mekanının üzeri büyükçe bir kubbe ile örtülüdür. İç kısmı 19'uncu yüzyıl özelliği gösteren kalem işleri ile süslü olan kubbenin sekizgen kasnağının köşe boşlukları yine sekizgen ağırlık kuleleri ile desteklenmiş ve estetik açıdan bir bütünlük sağlanmıştır.</p>
+            <br>
+            <p>Cami, kubbe kasnağının her yüzündeki ikişer küçük pencere ve beden duvarlarındaki üçü altta üçü üstte olmak üzere altışar pencere ile aydınlatılmıştır. Caminin en dikkat çekici yanlarından biri de avludaki şadırvanıdır. 19'uncu yüzyılda yapıldığı düşünülen şadırvan temel olarak ahşap yapılıdır. Sivri bakır külahını sekiz ahşap sütun taşır.</p>
+            <br>
+            <p>Şadırvanın asıl özelliği ise tavanındaki kalemişi süslemelerdir. Zileli Emin’in bu süslemeleri 1875 yılında yaptığı, süslemeler arasına düştüğü tarih ve isimden anlaşılmaktadır. Süslemelerde üç yerin resmedildiğine inanılır. İlki İstanbul’dur. Resim dikkatle incelendiğinde Galata ve Bayezid Kuleleri arası, Haliç ve Galata Köprüsü, Sultanahmet, Ayasofya ve Süleymaniye Camileri ve Çemberlitaş seçilebilmektedir.</p>
+            <br>
+            <p>Cami avlusunun Taşhan tarafındaki girişi de yine görülmeğe değerdir. Üzerinde küçük bir odacığı bulunan derin kemerli girişin kemeri renkli taşlardan örülmüştür. Avluda çapları yaklaşık 3 metre olan iki de yaşlı çınar bulunur.</p>
+        </div>
+    </div>
+</section>
+
+        <section id="bedesten" class="city-section mb-5 sticky-navbar-offset">
+             <div class="row align-items-center">
+                <div class="col-md-5 order-md-2">
+                    <img src="paşahamamı 2.jpeg" class="img-fluid" alt="Paşa Hamamı Detay">
+                </div>
+                <div class="col-md-7 order-md-1">
+                    <h3 class="mt-3 mt-md-0"><i class="bi bi-shop me-2"></i>Paşa Hamamı</h3>
+                    <p>Merzifonlu Kara Mustafa Paşa Külliyesi'nin bir parçası olan hamam külliyenin ana yapılarından uzakta, Hacı Bâlî mahallesinde yer almaktadır. Yapı hakkında hiçbir belge ve kayıt yoktur. Yapının vakfiye defterlerindeki kayıtlara göre 1678-1679 yılları arasında bitirildiği tahmin edilmektedir. 91. Osmanlı Sadrazamı Merzifonlu Kara Mustafa Paşa tarafından yaptırılan hamam plan olarak klasik Türk hamamlarındandır. Birbirine geçmiş bölümlerden oluşan hamamın düzgün bir planı yoktur. Birinci bölümü bir kubbeyle örtülü, ikinci ve üçüncü bölmeleri ayna tonozlu olarak inşa edilmiştir. Hamam sekizgen bir yapıda inşa edilmiştir.</p>
+                </div>
+            </div>
+        </section>
+        
+        </main>
+
+    
+    <footer class="bg-dark text-light text-center py-3 mt-auto">
+        <div class="container">
+            <p>© <script>document.write(new Date().getFullYear())</script> Kuzey Coşar. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</body>
+</html>
