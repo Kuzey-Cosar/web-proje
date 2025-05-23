@@ -22,7 +22,7 @@
 
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
-            <a class="navbar-brand" href="Anasayfa.html">Ana Sayfa</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <a class="navbar-brand" href="index.html">Ana Sayfa</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNavDropdown">
@@ -37,7 +37,6 @@
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="Müzik.html">Müzik</a></li>
-                            <li><a class="dropdown-item" href="Spor.html">Spor</a></li>
                             <li><a class="dropdown-item" href="Film.html">Film</a></li>
                         </ul>
                     </li>
@@ -50,56 +49,99 @@
                             <li><a class="dropdown-item" href="Mirasımız.html">Mirasımız</a></li>
                         </ul>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="iletisim.html">İletişim</a> 
+                    </li>
                 </ul>
                 <a href="login.html" class="btn btn-outline-danger" target="_blank">Sign In</a>
             </div>
         </div>
     </nav>
 
+
+    <header class="hero-keskek text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Keşkek Kültürümüz</h1>
+            <p class="lead col-lg-8 mx-auto">Bayramların coşkusu, sofraların bereketi, nesillerin mirası...</p>
+        </div>
+    </header>
+
     <main class="container mt-5 mb-5">
-        <header class="text-center mb-4">
-            <h1>Merzifon'un Kültürel Mirası: [Seçeceğin Eserin Adı Buraya Gelecek]</h1>
-            <p class="lead">Geçmişten günümüze uzanan bir değer...</p>
-            <hr>
-        </header>
 
-        <section id="miras-detaylari" class="heritage-details">
-            <article>
-                <div class="row align-items-center heritage-showcase mb-4">
-                    <div class="col-md-7">
-                        <img src="img/merzifon_eser_placeholder1.jpg" class="img-fluid mb-3" alt="[Eser Adı] - Görünüm 1">
-                        </div>
-                    <div class="col-md-5">
-                        <h2>[Eser Adı]</h2>
-                        <p><strong>Konum:</strong> Merzifon, Amasya, Türkiye</p>
-                        <p><strong>Yapım Yılı/Dönemi:</strong> [Örn: 17. Yüzyıl, Osmanlı Dönemi]</p>
-                        <p><strong>Banisi (Yaptıran):</strong> [Örn: Merzifonlu Kara Mustafa Paşa (Eğer biliniyorsa)]</p>
-                        <p><strong>Mimar:</strong> [Eğer biliniyorsa]</p>
-                    </div>
+        <section id="keskek-ve-kulturu" class="my-5">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-5 text-center">
+                    <img src="keskek.webp" class="img-fluid rounded shadow-lg keskek-img-main" alt="Dumanı Üstünde Merzifon Keşkeği">
                 </div>
-
-                <h3>Tarihçesi ve Önemi</h3>
-                <p>[Bu bölümde seçtiğin eserin tarihçesini anlatmalısın. Ne zaman, kim tarafından ve hangi amaçla yapıldığı, zaman içinde ne gibi değişikliklere uğradığı, Merzifon ve çevresi için neden önemli olduğu gibi bilgileri ekleyebilirsin. Paragraflar halinde yaz.]</p>
-                <p>[Örneğin, eserin yapıldığı dönemin sosyal ve kültürel koşullarından bahsedebilirsin.]</p>
-
-                <h3>Mimari Özellikleri</h3>
-                <p>[Eserin mimari tarzı, kullanılan malzemeler (taş, tuğla, ahşap vb.), planı (kare, dikdörtgen, kubbeli, eyvanlı vb.), süslemeleri (çini, hat sanatı, taş oymacılığı vb.) ve diğer dikkat çekici mimari detayları hakkında bilgi ver.]</p>
-                <ul class="list-group list-group-flush mb-3">
-                    <li class="list-group-item">Mimari Özellik 1: [Açıklama]</li>
-                    <li class="list-group-item">Mimari Özellik 2: [Açıklama]</li>
-                    <li class="list-group-item">Mimari Özellik 3: [Açıklama]</li>
-                </ul>
-
-                <h3>Günümüzdeki Durumu</h3>
-                <p>[Eserin günümüzde ne durumda olduğu (sağlam, restore edilmiş, harabe vb.), hangi amaçla kullanıldığı (ibadethane, müze, kültür merkezi, boş vb.) ve ziyaretçilere açık olup olmadığı gibi bilgileri ekle.]</p>
-            </article>
+                <div class="col-lg-7">
+                    <h2 class="section-title-custom">Bir Gelenekten Daha Fazlası</h2>
+                    <p class="fs-5">Keşkek, Merzifon'umuz için sadece bir yemek değildir; kökleri derinlere uzanan, kuşaktan kuşağa aktarılan canlı bir kültür mirasıdır. O, bir araya gelmenin, paylaşmanın ve bereketin sembolüdür.</p>
+                    <blockquote class="blockquote bg-light p-3 rounded shadow-sm mt-3">
+                        <p class="mb-0 fst-italic">"Merzifon'a özgü ve meşhur olan keşkek her bayram sabahında kahvaltılarda yerini alır ve bizim için vazgeçilmez kültürel bir özelliktir."</p>
+                        <footer class="blockquote-footer mt-1">Kuzey Coşar</footer>
+                    </blockquote>
+                    <p class="mt-3">Bu eşsiz lezzet, özellikle Ramazan ve Kurban Bayramı sabahlarında, tüm aileyi ve komşuları bir araya getiren kahvaltı sofralarının baş tacıdır. Yapımı emek ve sabır isteyen keşkek, aynı zamanda toplumsal dayanışmanın ve birlikte üretmenin de bir göstergesidir. Düğünlerde, özel kutlamalarda da sıkça yerini alır.</p>
+                    </div>
+            </div>
         </section>
 
-        <section id="konum-harita" class="mt-4">
-            <h3>Konumu</h3>
-            <p>[Eserin Merzifon içindeki konumu hakkında kısa bir bilgi ve eğer mümkünse Google Haritalar'dan alınmış bir gömme (embed) kodu eklenebilir.]</p>
-            </section>
+        <hr class="my-5">
+
+        <section id="keskek-tarifi" class="my-5">
+            <h2 class="section-title-custom text-center mb-4">Geleneksel Merzifon Keşkeği Tarifi</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+                    <div class="card shadow-lg recipe-card">
+                        <div class="card-header text-center">
+                            <h4 class="mb-0"><i class="bi bi-card-checklist me-2"></i>Malzemeler</h4>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">1 kg aşurelik buğday (yarma/dövme).</li>
+                            <li class="list-group-item">500-750 gr kemikli et (tercihen kuzu gerdan, dana veya tavuk da kullanılabilir).</li>
+                            <li class="list-group-item">Tuz (damak zevkine göre).</li>
+                            <li class="list-group-item">Yeteri kadar sıcak su</li>
+                            <li class="list-group-item"><strong>Üzeri İçin:</strong></li>
+                            <li class="list-group-item ps-5">2-3 yemek kaşığı tereyağı</li>
+                            <li class="list-group-item ps-5">2-3 yemek kaşığı salça (isteğe bağlı birazcık biber salçası da koyabilirsiniz).</li>
+                            <li class="list-group-item ps-5">Pulbiber, karabiber ve tuz (isteğe bağlı).</li>
+                        </ul>
+                        <div class="card-header text-center mt-3">
+                            <h4 class="mb-0"><i class="bi bi-tools me-2"></i>Hazırlanışı</h4>
+                        </div>
+                        <div class="card-body">
+                            <ol class="list-group list-group-numbered">
+                                <li class="list-group-item">Buğdayı bir gece önceden bol su ile ıslatın. Ertesi gün suyunu süzüp yıkayın.</li>
+                                <li class="list-group-item">Eti büyük bir tencereye alın, üzerini geçecek kadar su ekleyip iyice haşlayın. Etler kemiklerinden kolayca ayrılacak kıvama gelince ocaktan alın. Etin suyunu süzüp bir kenara ayırın (bu suyu keşkekte kullanacağız). Etleri kemiklerinden ayırıp didikleyin.</li>
+                                <li class="list-group-item">Geniş ve kalın tabanlı bir tencereye yıkanmış buğdayı, didiklenmiş etleri ve tuzu koyun. Ayırdığınız et suyunu ve gerekirse sıcak suyu, buğdayın üzerini yaklaşık 4-5 parmak geçecek kadar ekleyin.</li>
+                                <li class="list-group-item">Tencereyi ocağa alın. Kaynamaya başlayınca altını kısın. Ara sıra karıştırarak ve dibinin tutmamasına özen göstererek buğdaylar tamamen eriyip etle özdeşleşene kadar (bu işlem yöreye ve kullanılan malzemeye göre 4 ila 8 saat sürebilir) pişirin. Gerekirse bu süreçte azar azar sıcak su ilavesi yapabilirsiniz.</li>
+                                <li class="list-group-item">Keşkek, buğday taneleri tamamen kaybolup sakız gibi bir kıvam aldığında pişmiş demektir. Bu aşamada, büyük bir tahta kaşıkla veya özel keşkek dövme tokmağıyla keşkeği tencerenin içinde uzun süre (en az 15-20 dakika) döverek macun kıvamına getirin. Bu dövme işlemi, keşkeğin lezzetinin ve kıvamının sırrıdır.</li>
+                                <li class="list-group-item">Servis yapmadan hemen önce, ayrı bir tavada tereyağını eritin. Üzerine salça ekleyerek istediğiniz kıvama getirin. İsteğe bağlı baharatlardan da ekleyebilirsiniz.</li>
+                                <li class="list-group-item">Keşkeği servis tabaklarına alın. Ortasını kaşıkla hafifçe çukurlaştırıp üzerine bolca kızgın tereyağlı sos gezdirin. Sıcak olarak servis yapın.</li>
+                            </ol>
+                            <p class="mt-3 text-center fw-bold">Afiyet olsun!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 mt-3 mx-auto" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="keskek 2.jpeg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Benim Önerim</h5>
+        <p class="card-text">Keşkeği asıl geleneksel haliyle yemek isterseniz: Öncelikle tencere yerine içini bir çömleğe hazırlayın ve geceden bir ekmek fırınına koyun. Böylelikle odun ateşinde yavaş yavaş pişen keşkek çok daha lezzetli olacaktır.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+        </section>
+
     </main>
+
+    
     <footer class="bg-dark text-light text-center py-3 mt-auto">
         <div class="container">
             <p>© <script>document.write(new Date().getFullYear())</script> Kuzey Coşar. Tüm hakları saklıdır.</p>

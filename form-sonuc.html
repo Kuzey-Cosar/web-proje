@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Gönderim Sonucu - Kuzey Coşar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> <style>
+        dt { font-weight: bold; }
+        dd { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ana Sayfa</a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="iletisim.html">İletişim Sayfasına Dön</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mt-4 mb-5">
+        <header class="text-center my-5">
+            <h1>Gönderilen Form Bilgileri</h1>
+            <p class="lead">İletişim formundan gönderdiğiniz bilgiler aşağıdadır.</p>
+        </header>
+
+        <div class="card">
+            <div class="card-header">
+                Form Detayları
+            </div>
+            <div class="card-body">
+                <dl id="formVerileriListesi" class="row">
+                    <p id="veriYokMesaji" class="text-muted">Görüntülenecek form verisi bulunamadı. Lütfen önce iletişim formunu doldurun.</p>
+                </dl>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <a href="iletisim.html" class="btn btn-primary">Yeni Form Doldur</a>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">© <script>document.write(new Date().getFullYear())</script> Kuzey Coşar. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const formVerileriListesi = document.getElementById('formVerileriListesi');
+            const veriYokMesaji = document.getElementById('veriYokMesaji');
+            const formData = localStorage.getItem('iletisimFormuVerileri');
+
+            if (formData && formVerileriListesi) {
+                veriYokMesaji.style.display = 'none'; // Veri varsa "veri yok" mesajını gizle
+                const veriler = JSON.parse(formData);
+                
+                let htmlOutput = '';
+                for (const key in veriler) {
+                    if (veriler.hasOwnProperty(key)) {
+                        // Form elemanlarının Türkçe karşılıkları (isteğe bağlı)
+                        const etiketler = {
+                            'ad': 'Adınız',
+                            'soyad': 'Soyadınız',
+                            'email': 'E-posta Adresiniz',
+                            'telefon': 'Telefon Numaranız',
+                            'dogumTarihi': 'Doğum Tarihiniz',
+                            'cinsiyet': 'Cinsiyet',
+                            'konular[]': 'İletişim Konuları', // Checkbox'lar dizi olarak gelebilir
+                            'sehir': 'Yaşadığınız Şehir',
+                            'yas': 'Yaşınız',
+                            'memnuniyet': 'Site Memnuniyet Düzeyiniz',
+                            'favoriRenk': 'Favori Renginiz',
+                            'ekDosya': 'Ek Dosya Adı',
+                            'mesaj': 'Mesajınız',
+                            'formGonderimZamani': 'Gönderim Zamanı'
+                        };
+                        const etiket = etiketler[key] || key.charAt(0).toUpperCase() + key.slice(1); // Etiket yoksa anahtarı kullan
+                        
+                        let deger = veriler[key];
+                        if (key === 'konular[]' && Array.isArray(deger)) { // Checkbox'lar için
+                            deger = deger.join(', ');
+                        }
+                        if (key === 'favoriRenk') {
+                            deger = `<span style="display:inline-block; width:20px; height:20px; background-color:${deger}; border:1px solid #ccc; vertical-align:middle; margin-right:5px;"></span> ${deger}`;
+                        }
+
+
+                        htmlOutput += `<dt class="col-sm-4">${etiket}:</dt><dd class="col-sm-8">${deger || '-'}</dd>`;
+                    }
+                }
+                formVerileriListesi.innerHTML = htmlOutput;
+                // localStorage.removeItem('iletisimFormuVerileri'); // Verileri gösterdikten sonra silmek istersen
+            } else if (formVerileriListesi) {
+                veriYokMesaji.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>
