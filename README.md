@@ -1,6 +1,6 @@
 # Kişisel Web Sitesi
 
-Web Teknolojileri dersi için yaptığım kişisel web sitesi. HTML, CSS ve Bootstrap 5 ile hazırlandı, giriş sayfası için küçük bir PHP kısmı var.
+Ders ödevi olarak yaptığım kişisel web sitesi. HTML, CSS ve Bootstrap 5 ile hazırlandı, giriş sayfası için küçük bir PHP kısmı var.
 
 ## Sayfalar
 
